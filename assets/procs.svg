@@ -1,0 +1,205 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300" role="img" aria-label="A process monitor with CPU meters and each project running as a process">
+  <style>
+    text { font-family: ui-monospace, 'SF Mono', 'Cascadia Mono', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace; }
+    .ink { fill: #e6edf3; } .mute { fill: #7d8590; } .red { fill: #e5243b; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+
+    .b { transform-box: fill-box; transform-origin: left; }
+    .up { animation: up 1s steps(1) infinite; }
+    @keyframes cpu0 { 0.0% { transform: scaleX(0.14); } 10.0% { transform: scaleX(0.90); } 20.0% { transform: scaleX(0.63); } 30.0% { transform: scaleX(0.78); } 40.0% { transform: scaleX(0.15); } 50.0% { transform: scaleX(0.82); } 60.0% { transform: scaleX(0.14); } 70.0% { transform: scaleX(0.83); } 80.0% { transform: scaleX(0.47); } 90.0% { transform: scaleX(0.38); } 100% { transform: scaleX(0.52); } }
+.cpu0 { animation: cpu0 3.61s ease-in-out -2.78s infinite alternate; }
+@keyframes cpu1 { 0.0% { transform: scaleX(0.31); } 10.0% { transform: scaleX(0.19); } 20.0% { transform: scaleX(0.54); } 30.0% { transform: scaleX(0.29); } 40.0% { transform: scaleX(0.18); } 50.0% { transform: scaleX(0.22); } 60.0% { transform: scaleX(0.12); } 70.0% { transform: scaleX(0.26); } 80.0% { transform: scaleX(0.35); } 90.0% { transform: scaleX(0.35); } 100% { transform: scaleX(0.52); } }
+.cpu1 { animation: cpu1 4.02s ease-in-out -0.87s infinite alternate; }
+@keyframes cpu2 { 0.0% { transform: scaleX(0.52); } 10.0% { transform: scaleX(0.23); } 20.0% { transform: scaleX(0.38); } 30.0% { transform: scaleX(0.10); } 40.0% { transform: scaleX(0.30); } 50.0% { transform: scaleX(0.09); } 60.0% { transform: scaleX(0.72); } 70.0% { transform: scaleX(0.56); } 80.0% { transform: scaleX(0.24); } 90.0% { transform: scaleX(0.49); } 100% { transform: scaleX(0.52); } }
+.cpu2 { animation: cpu2 4.37s ease-in-out -0.32s infinite alternate; }
+@keyframes cpu3 { 0.0% { transform: scaleX(0.79); } 10.0% { transform: scaleX(0.46); } 20.0% { transform: scaleX(0.51); } 30.0% { transform: scaleX(0.81); } 40.0% { transform: scaleX(0.42); } 50.0% { transform: scaleX(0.52); } 60.0% { transform: scaleX(0.68); } 70.0% { transform: scaleX(0.93); } 80.0% { transform: scaleX(0.38); } 90.0% { transform: scaleX(0.80); } 100% { transform: scaleX(0.52); } }
+.cpu3 { animation: cpu3 3.91s ease-in-out -1.91s infinite alternate; }
+@keyframes cpu4 { 0.0% { transform: scaleX(0.43); } 10.0% { transform: scaleX(0.38); } 20.0% { transform: scaleX(0.13); } 30.0% { transform: scaleX(0.19); } 40.0% { transform: scaleX(0.14); } 50.0% { transform: scaleX(0.72); } 60.0% { transform: scaleX(0.30); } 70.0% { transform: scaleX(0.22); } 80.0% { transform: scaleX(0.15); } 90.0% { transform: scaleX(0.81); } 100% { transform: scaleX(0.52); } }
+.cpu4 { animation: cpu4 4.24s ease-in-out -2.01s infinite alternate; }
+@keyframes cpu5 { 0.0% { transform: scaleX(0.33); } 10.0% { transform: scaleX(0.29); } 20.0% { transform: scaleX(0.33); } 30.0% { transform: scaleX(0.48); } 40.0% { transform: scaleX(0.22); } 50.0% { transform: scaleX(0.47); } 60.0% { transform: scaleX(0.31); } 70.0% { transform: scaleX(0.92); } 80.0% { transform: scaleX(0.93); } 90.0% { transform: scaleX(0.56); } 100% { transform: scaleX(0.52); } }
+.cpu5 { animation: cpu5 2.99s ease-in-out -2.90s infinite alternate; }
+@keyframes up { 0%, 4.99% { opacity: 1; } 5.00%, 100% { opacity: 0; } }
+.up0 { opacity: 0; animation: up 20s steps(1) -20.00s infinite; }
+.up1 { opacity: 0; animation: up 20s steps(1) -19.00s infinite; }
+.up2 { opacity: 0; animation: up 20s steps(1) -18.00s infinite; }
+.up3 { opacity: 0; animation: up 20s steps(1) -17.00s infinite; }
+.up4 { opacity: 0; animation: up 20s steps(1) -16.00s infinite; }
+.up5 { opacity: 0; animation: up 20s steps(1) -15.00s infinite; }
+.up6 { opacity: 0; animation: up 20s steps(1) -14.00s infinite; }
+.up7 { opacity: 0; animation: up 20s steps(1) -13.00s infinite; }
+.up8 { opacity: 0; animation: up 20s steps(1) -12.00s infinite; }
+.up9 { opacity: 0; animation: up 20s steps(1) -11.00s infinite; }
+.up10 { opacity: 0; animation: up 20s steps(1) -10.00s infinite; }
+.up11 { opacity: 0; animation: up 20s steps(1) -9.00s infinite; }
+.up12 { opacity: 0; animation: up 20s steps(1) -8.00s infinite; }
+.up13 { opacity: 0; animation: up 20s steps(1) -7.00s infinite; }
+.up14 { opacity: 0; animation: up 20s steps(1) -6.00s infinite; }
+.up15 { opacity: 0; animation: up 20s steps(1) -5.00s infinite; }
+.up16 { opacity: 0; animation: up 20s steps(1) -4.00s infinite; }
+.up17 { opacity: 0; animation: up 20s steps(1) -3.00s infinite; }
+.up18 { opacity: 0; animation: up 20s steps(1) -2.00s infinite; }
+.up19 { opacity: 0; animation: up 20s steps(1) -1.00s infinite; }
+@keyframes p0_ { 0%, 24.99% { opacity: 1; } 25.00%, 100% { opacity: 0; } }
+.p0_0 { opacity: 0; animation: p0_ 4s steps(1) -4.00s infinite; }
+.p0_1 { opacity: 0; animation: p0_ 4s steps(1) -3.00s infinite; }
+.p0_2 { opacity: 0; animation: p0_ 4s steps(1) -2.00s infinite; }
+.p0_3 { opacity: 0; animation: p0_ 4s steps(1) -1.00s infinite; }
+@keyframes m0 { 0.0% { transform: scaleX(0.53); } 16.7% { transform: scaleX(0.30); } 33.3% { transform: scaleX(0.53); } 50.0% { transform: scaleX(0.15); } 66.7% { transform: scaleX(0.35); } 83.3% { transform: scaleX(0.22); } 100% { transform: scaleX(0.53); } }
+.m0 { animation: m0 4.20s ease-in-out -0.13s infinite alternate; }
+@keyframes p1_ { 0%, 24.99% { opacity: 1; } 25.00%, 100% { opacity: 0; } }
+.p1_0 { opacity: 0; animation: p1_ 3s steps(1) -3.00s infinite; }
+.p1_1 { opacity: 0; animation: p1_ 3s steps(1) -2.25s infinite; }
+.p1_2 { opacity: 0; animation: p1_ 3s steps(1) -1.50s infinite; }
+.p1_3 { opacity: 0; animation: p1_ 3s steps(1) -0.75s infinite; }
+@keyframes m1 { 0.0% { transform: scaleX(0.64); } 16.7% { transform: scaleX(0.69); } 33.3% { transform: scaleX(0.81); } 50.0% { transform: scaleX(0.44); } 66.7% { transform: scaleX(0.39); } 83.3% { transform: scaleX(0.89); } 100% { transform: scaleX(0.53); } }
+.m1 { animation: m1 3.45s ease-in-out -2.17s infinite alternate; }
+@keyframes p2_ { 0%, 24.99% { opacity: 1; } 25.00%, 100% { opacity: 0; } }
+.p2_0 { opacity: 0; animation: p2_ 5s steps(1) -5.00s infinite; }
+.p2_1 { opacity: 0; animation: p2_ 5s steps(1) -3.75s infinite; }
+.p2_2 { opacity: 0; animation: p2_ 5s steps(1) -2.50s infinite; }
+.p2_3 { opacity: 0; animation: p2_ 5s steps(1) -1.25s infinite; }
+@keyframes m2 { 0.0% { transform: scaleX(0.68); } 16.7% { transform: scaleX(0.53); } 33.3% { transform: scaleX(0.83); } 50.0% { transform: scaleX(0.71); } 66.7% { transform: scaleX(0.58); } 83.3% { transform: scaleX(0.76); } 100% { transform: scaleX(0.53); } }
+.m2 { animation: m2 3.05s ease-in-out -2.06s infinite alternate; }
+@keyframes p3_ { 0%, 24.99% { opacity: 1; } 25.00%, 100% { opacity: 0; } }
+.p3_0 { opacity: 0; animation: p3_ 4s steps(1) -4.00s infinite; }
+.p3_1 { opacity: 0; animation: p3_ 4s steps(1) -3.00s infinite; }
+.p3_2 { opacity: 0; animation: p3_ 4s steps(1) -2.00s infinite; }
+.p3_3 { opacity: 0; animation: p3_ 4s steps(1) -1.00s infinite; }
+@keyframes m3 { 0.0% { transform: scaleX(0.78); } 16.7% { transform: scaleX(0.57); } 33.3% { transform: scaleX(0.62); } 50.0% { transform: scaleX(0.62); } 66.7% { transform: scaleX(0.66); } 83.3% { transform: scaleX(0.52); } 100% { transform: scaleX(0.53); } }
+.m3 { animation: m3 3.01s ease-in-out -2.39s infinite alternate; }
+@keyframes p4_ { 0%, 24.99% { opacity: 1; } 25.00%, 100% { opacity: 0; } }
+.p4_0 { opacity: 0; animation: p4_ 4s steps(1) -4.00s infinite; }
+.p4_1 { opacity: 0; animation: p4_ 4s steps(1) -3.00s infinite; }
+.p4_2 { opacity: 0; animation: p4_ 4s steps(1) -2.00s infinite; }
+.p4_3 { opacity: 0; animation: p4_ 4s steps(1) -1.00s infinite; }
+@keyframes m4 { 0.0% { transform: scaleX(0.34); } 16.7% { transform: scaleX(0.21); } 33.3% { transform: scaleX(0.35); } 50.0% { transform: scaleX(0.70); } 66.7% { transform: scaleX(0.30); } 83.3% { transform: scaleX(0.70); } 100% { transform: scaleX(0.53); } }
+.m4 { animation: m4 5.93s ease-in-out -1.48s infinite alternate; }
+@keyframes p5_ { 0%, 24.99% { opacity: 1; } 25.00%, 100% { opacity: 0; } }
+.p5_0 { opacity: 0; animation: p5_ 5s steps(1) -5.00s infinite; }
+.p5_1 { opacity: 0; animation: p5_ 5s steps(1) -3.75s infinite; }
+.p5_2 { opacity: 0; animation: p5_ 5s steps(1) -2.50s infinite; }
+.p5_3 { opacity: 0; animation: p5_ 5s steps(1) -1.25s infinite; }
+@keyframes m5 { 0.0% { transform: scaleX(0.63); } 16.7% { transform: scaleX(0.21); } 33.3% { transform: scaleX(0.26); } 50.0% { transform: scaleX(0.34); } 66.7% { transform: scaleX(0.71); } 83.3% { transform: scaleX(0.38); } 100% { transform: scaleX(0.53); } }
+.m5 { animation: m5 4.70s ease-in-out -0.04s infinite alternate; }
+@keyframes p6_ { 0%, 24.99% { opacity: 1; } 25.00%, 100% { opacity: 0; } }
+.p6_0 { opacity: 0; animation: p6_ 4s steps(1) -4.00s infinite; }
+.p6_1 { opacity: 0; animation: p6_ 4s steps(1) -3.00s infinite; }
+.p6_2 { opacity: 0; animation: p6_ 4s steps(1) -2.00s infinite; }
+.p6_3 { opacity: 0; animation: p6_ 4s steps(1) -1.00s infinite; }
+@keyframes m6 { 0.0% { transform: scaleX(0.37); } 16.7% { transform: scaleX(0.54); } 33.3% { transform: scaleX(0.50); } 50.0% { transform: scaleX(0.50); } 66.7% { transform: scaleX(0.24); } 83.3% { transform: scaleX(0.82); } 100% { transform: scaleX(0.53); } }
+.m6 { animation: m6 3.60s ease-in-out -2.93s infinite alternate; }
+
+    .sel { animation: sel 14s steps(1) infinite; }
+    @keyframes sel { 0.00% { transform: translateY(0px); } 14.29% { transform: translateY(27px); } 28.57% { transform: translateY(54px); } 42.86% { transform: translateY(81px); } 57.14% { transform: translateY(108px); } 71.43% { transform: translateY(135px); } 85.71% { transform: translateY(162px); } 100% { transform: translateY(0); } }
+    </style>
+  <rect x=".5" y=".5" width="879" height="299" rx="6" fill="#0d1117" stroke="#262c36"/>
+  <text x="28" y="40" class="mute" font-size="12">tony@victus</text>
+  <text x="160" y="40" class="mute" font-size="10">0</text>
+  <rect x="172" y="31" width="66" height="10" fill="#151b23"/>
+  <rect class="b cpu0" x="172" y="31" width="66" height="10" fill="#e5243b" opacity="1"/>
+  <text x="256" y="40" class="mute" font-size="10">1</text>
+  <rect x="268" y="31" width="66" height="10" fill="#151b23"/>
+  <rect class="b cpu1" x="268" y="31" width="66" height="10" fill="#7d8590" opacity="0.6"/>
+  <text x="352" y="40" class="mute" font-size="10">2</text>
+  <rect x="364" y="31" width="66" height="10" fill="#151b23"/>
+  <rect class="b cpu2" x="364" y="31" width="66" height="10" fill="#7d8590" opacity="0.6"/>
+  <text x="448" y="40" class="mute" font-size="10">3</text>
+  <rect x="460" y="31" width="66" height="10" fill="#151b23"/>
+  <rect class="b cpu3" x="460" y="31" width="66" height="10" fill="#e5243b" opacity="1"/>
+  <text x="544" y="40" class="mute" font-size="10">4</text>
+  <rect x="556" y="31" width="66" height="10" fill="#151b23"/>
+  <rect class="b cpu4" x="556" y="31" width="66" height="10" fill="#7d8590" opacity="0.6"/>
+  <text x="640" y="40" class="mute" font-size="10">5</text>
+  <rect x="652" y="31" width="66" height="10" fill="#151b23"/>
+  <rect class="b cpu5" x="652" y="31" width="66" height="10" fill="#7d8590" opacity="0.6"/>
+  <g class="up0"><text x="852" y="40" text-anchor="end" class="ink" font-size="12">up 3d 04:10:00</text></g>
+  <g class="up1"><text x="852" y="40" text-anchor="end" class="ink" font-size="12">up 3d 04:10:01</text></g>
+  <g class="up2"><text x="852" y="40" text-anchor="end" class="ink" font-size="12">up 3d 04:10:02</text></g>
+  <g class="up3"><text x="852" y="40" text-anchor="end" class="ink" font-size="12">up 3d 04:10:03</text></g>
+  <g class="up4"><text x="852" y="40" text-anchor="end" class="ink" font-size="12">up 3d 04:10:04</text></g>
+  <g class="up5"><text x="852" y="40" text-anchor="end" class="ink" font-size="12">up 3d 04:10:05</text></g>
+  <g class="up6"><text x="852" y="40" text-anchor="end" class="ink" font-size="12">up 3d 04:10:06</text></g>
+  <g class="up7"><text x="852" y="40" text-anchor="end" class="ink" font-size="12">up 3d 04:10:07</text></g>
+  <g class="up8"><text x="852" y="40" text-anchor="end" class="ink" font-size="12">up 3d 04:10:08</text></g>
+  <g class="up9"><text x="852" y="40" text-anchor="end" class="ink" font-size="12">up 3d 04:10:09</text></g>
+  <g class="up10"><text x="852" y="40" text-anchor="end" class="ink" font-size="12">up 3d 04:10:10</text></g>
+  <g class="up11"><text x="852" y="40" text-anchor="end" class="ink" font-size="12">up 3d 04:10:11</text></g>
+  <g class="up12"><text x="852" y="40" text-anchor="end" class="ink" font-size="12">up 3d 04:10:12</text></g>
+  <g class="up13"><text x="852" y="40" text-anchor="end" class="ink" font-size="12">up 3d 04:10:13</text></g>
+  <g class="up14"><text x="852" y="40" text-anchor="end" class="ink" font-size="12">up 3d 04:10:14</text></g>
+  <g class="up15"><text x="852" y="40" text-anchor="end" class="ink" font-size="12">up 3d 04:10:15</text></g>
+  <g class="up16"><text x="852" y="40" text-anchor="end" class="ink" font-size="12">up 3d 04:10:16</text></g>
+  <g class="up17"><text x="852" y="40" text-anchor="end" class="ink" font-size="12">up 3d 04:10:17</text></g>
+  <g class="up18"><text x="852" y="40" text-anchor="end" class="ink" font-size="12">up 3d 04:10:18</text></g>
+  <g class="up19"><text x="852" y="40" text-anchor="end" class="ink" font-size="12">up 3d 04:10:19</text></g>
+  <rect class="sel" x="20" y="89" width="840" height="23" fill="#5c1019" opacity=".45"/>
+  <rect x="20" y="62" width="840" height="22" fill="#151b23"/>
+  <text x="28" y="78" class="mute" font-size="11.5">PID</text>
+  <text x="92" y="78" class="mute" font-size="11.5">CPU%</text>
+  <text x="150" y="78" class="mute" font-size="11.5">MEM</text>
+  <text x="300" y="78" class="mute" font-size="11.5">COMMAND</text>
+  <text x="28" y="106" class="mute" font-size="12.5">6271</text>
+  <g class="p0_0"><text x="126" y="106" text-anchor="end" class="ink" font-size="12.5"> 4.2</text></g>
+  <g class="p0_1"><text x="126" y="106" text-anchor="end" class="ink" font-size="12.5"> 3.5</text></g>
+  <g class="p0_2"><text x="126" y="106" text-anchor="end" class="ink" font-size="12.5"> 6.2</text></g>
+  <g class="p0_3"><text x="126" y="106" text-anchor="end" class="ink" font-size="12.5"> 1.8</text></g>
+  <rect x="150" y="97" width="120" height="9" fill="#151b23"/>
+  <rect class="b m0" x="150" y="97" width="120" height="9" fill="#7d8590" opacity=".6"/>
+  <text x="300" y="106" font-size="12.5"><tspan class="red" font-weight="700">kiljoy</tspan><tspan class="mute"> --daemon --fan-curve=quiet</tspan></text>
+  <text x="852" y="106" class="mute" font-size="11" text-anchor="end">rust</text>
+  <text x="28" y="133" class="mute" font-size="12.5">1568</text>
+  <g class="p1_0"><text x="126" y="133" text-anchor="end" class="ink" font-size="12.5"> 2.9</text></g>
+  <g class="p1_1"><text x="126" y="133" text-anchor="end" class="ink" font-size="12.5"> 5.8</text></g>
+  <g class="p1_2"><text x="126" y="133" text-anchor="end" class="ink" font-size="12.5"> 1.0</text></g>
+  <g class="p1_3"><text x="126" y="133" text-anchor="end" class="ink" font-size="12.5"> 8.6</text></g>
+  <rect x="150" y="124" width="120" height="9" fill="#151b23"/>
+  <rect class="b m1" x="150" y="124" width="120" height="9" fill="#7d8590" opacity=".6"/>
+  <text x="300" y="133" font-size="12.5"><tspan class="ink" font-weight="700">chronos</tspan><tspan class="mute"> --index C:\</tspan></text>
+  <text x="852" y="133" class="mute" font-size="11" text-anchor="end">rust</text>
+  <text x="28" y="160" class="mute" font-size="12.5">3571</text>
+  <g class="p2_0"><text x="126" y="160" text-anchor="end" class="ink" font-size="12.5"> 0.7</text></g>
+  <g class="p2_1"><text x="126" y="160" text-anchor="end" class="ink" font-size="12.5"> 7.6</text></g>
+  <g class="p2_2"><text x="126" y="160" text-anchor="end" class="ink" font-size="12.5"> 8.1</text></g>
+  <g class="p2_3"><text x="126" y="160" text-anchor="end" class="ink" font-size="12.5"> 5.8</text></g>
+  <rect x="150" y="151" width="120" height="9" fill="#151b23"/>
+  <rect class="b m2" x="150" y="151" width="120" height="9" fill="#7d8590" opacity=".6"/>
+  <text x="300" y="160" font-size="12.5"><tspan class="ink" font-weight="700">yt-mujik</tspan><tspan class="mute"> --tray</tspan></text>
+  <text x="852" y="160" class="mute" font-size="11" text-anchor="end">tauri</text>
+  <text x="28" y="187" class="mute" font-size="12.5">4967</text>
+  <g class="p3_0"><text x="126" y="187" text-anchor="end" class="ink" font-size="12.5"> 1.0</text></g>
+  <g class="p3_1"><text x="126" y="187" text-anchor="end" class="ink" font-size="12.5"> 0.7</text></g>
+  <g class="p3_2"><text x="126" y="187" text-anchor="end" class="ink" font-size="12.5"> 5.8</text></g>
+  <g class="p3_3"><text x="126" y="187" text-anchor="end" class="ink" font-size="12.5"> 8.6</text></g>
+  <rect x="150" y="178" width="120" height="9" fill="#151b23"/>
+  <rect class="b m3" x="150" y="178" width="120" height="9" fill="#7d8590" opacity=".6"/>
+  <text x="300" y="187" font-size="12.5"><tspan class="ink" font-weight="700">node</tspan><tspan class="mute"> sist-erp/server.js</tspan></text>
+  <text x="852" y="187" class="mute" font-size="11" text-anchor="end">js</text>
+  <text x="28" y="214" class="mute" font-size="12.5">9440</text>
+  <g class="p4_0"><text x="126" y="214" text-anchor="end" class="ink" font-size="12.5"> 8.1</text></g>
+  <g class="p4_1"><text x="126" y="214" text-anchor="end" class="ink" font-size="12.5"> 1.1</text></g>
+  <g class="p4_2"><text x="126" y="214" text-anchor="end" class="ink" font-size="12.5"> 4.9</text></g>
+  <g class="p4_3"><text x="126" y="214" text-anchor="end" class="ink" font-size="12.5"> 6.8</text></g>
+  <rect x="150" y="205" width="120" height="9" fill="#151b23"/>
+  <rect class="b m4" x="150" y="205" width="120" height="9" fill="#7d8590" opacity=".6"/>
+  <text x="300" y="214" font-size="12.5"><tspan class="ink" font-weight="700">python</tspan><tspan class="mute"> satquery/app.py --sentinel 1,2</tspan></text>
+  <text x="852" y="214" class="mute" font-size="11" text-anchor="end">py</text>
+  <text x="28" y="241" class="mute" font-size="12.5">7467</text>
+  <g class="p5_0"><text x="126" y="241" text-anchor="end" class="ink" font-size="12.5"> 1.0</text></g>
+  <g class="p5_1"><text x="126" y="241" text-anchor="end" class="ink" font-size="12.5"> 8.2</text></g>
+  <g class="p5_2"><text x="126" y="241" text-anchor="end" class="ink" font-size="12.5"> 2.8</text></g>
+  <g class="p5_3"><text x="126" y="241" text-anchor="end" class="ink" font-size="12.5"> 0.7</text></g>
+  <rect x="150" y="232" width="120" height="9" fill="#151b23"/>
+  <rect class="b m5" x="150" y="232" width="120" height="9" fill="#7d8590" opacity=".6"/>
+  <text x="300" y="241" font-size="12.5"><tspan class="ink" font-weight="700">streamlit</tspan><tspan class="mute"> run hackverse/app.py</tspan></text>
+  <text x="852" y="241" class="mute" font-size="11" text-anchor="end">py</text>
+  <text x="28" y="268" class="mute" font-size="12.5">2193</text>
+  <g class="p6_0"><text x="126" y="268" text-anchor="end" class="ink" font-size="12.5"> 4.5</text></g>
+  <g class="p6_1"><text x="126" y="268" text-anchor="end" class="ink" font-size="12.5"> 8.8</text></g>
+  <g class="p6_2"><text x="126" y="268" text-anchor="end" class="ink" font-size="12.5"> 1.2</text></g>
+  <g class="p6_3"><text x="126" y="268" text-anchor="end" class="ink" font-size="12.5"> 2.2</text></g>
+  <rect x="150" y="259" width="120" height="9" fill="#151b23"/>
+  <rect class="b m6" x="150" y="259" width="120" height="9" fill="#7d8590" opacity=".6"/>
+  <text x="300" y="268" font-size="12.5"><tspan class="ink" font-weight="700">python</tspan><tspan class="mute"> scrapaahh.py --ticker RELIANCE</tspan></text>
+  <text x="852" y="268" class="mute" font-size="11" text-anchor="end">py</text>
+
+</svg>

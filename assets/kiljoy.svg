@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="260" viewBox="0 0 440 260" role="img" aria-label="KilJoy: a spinning fan and a fan curve with a moving point">
+  <style>
+    text { font-family: ui-monospace, 'SF Mono', 'Cascadia Mono', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace; }
+    .ink { fill: #e6edf3; } .mute { fill: #7d8590; } .red { fill: #e5243b; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+
+    .fan { transform-origin: 96px 160px; animation: spin .9s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .spark { animation: scroll 6s linear infinite; }
+    @keyframes scroll { to { transform: translateX(-160px); } }
+    @keyframes rpm { 0%, 19.99% { opacity: 1; } 20.00%, 100% { opacity: 0; } }
+.rpm0 { opacity: 0; animation: rpm 5s steps(1) -5.00s infinite; }
+.rpm1 { opacity: 0; animation: rpm 5s steps(1) -4.00s infinite; }
+.rpm2 { opacity: 0; animation: rpm 5s steps(1) -3.00s infinite; }
+.rpm3 { opacity: 0; animation: rpm 5s steps(1) -2.00s infinite; }
+.rpm4 { opacity: 0; animation: rpm 5s steps(1) -1.00s infinite; }
+</style>
+  <rect x=".5" y=".5" width="439" height="259" rx="6" fill="#0d1117" stroke="#262c36"/>
+  <text x="24" y="40" class="ink" font-size="20" font-weight="700">KilJoy</text>
+  <text x="416" y="40" class="mute" font-size="12" text-anchor="end">Rust</text>
+  <text x="24" y="64" class="mute" font-size="12.5">fan curves, GPU power and telemetry for HP Victus</text>
+  <line x1="24" y1="80" x2="416" y2="80" stroke="#262c36"/>
+  <circle cx="96" cy="160" r="54" fill="none" stroke="#262c36" stroke-width="2"/>
+  <g class="fan"><path d="M96 160 C 114 150, 136 152, 140 166 C 126 164, 110 168, 96 160Z" fill="#7d8590" opacity=".85" transform="rotate(0 96 160)"/><path d="M96 160 C 114 150, 136 152, 140 166 C 126 164, 110 168, 96 160Z" fill="#7d8590" opacity=".85" transform="rotate(72 96 160)"/><path d="M96 160 C 114 150, 136 152, 140 166 C 126 164, 110 168, 96 160Z" fill="#7d8590" opacity=".85" transform="rotate(144 96 160)"/><path d="M96 160 C 114 150, 136 152, 140 166 C 126 164, 110 168, 96 160Z" fill="#7d8590" opacity=".85" transform="rotate(216 96 160)"/><path d="M96 160 C 114 150, 136 152, 140 166 C 126 164, 110 168, 96 160Z" fill="#7d8590" opacity=".85" transform="rotate(288 96 160)"/></g>
+  <circle cx="96" cy="160" r="9" fill="#e5243b"/>
+  <g class="rpm0"><text x="96" y="236" text-anchor="middle" class="ink" font-size="12">2140 rpm</text></g>
+  <g class="rpm1"><text x="96" y="236" text-anchor="middle" class="ink" font-size="12">2380 rpm</text></g>
+  <g class="rpm2"><text x="96" y="236" text-anchor="middle" class="ink" font-size="12">2610 rpm</text></g>
+  <g class="rpm3"><text x="96" y="236" text-anchor="middle" class="ink" font-size="12">2470 rpm</text></g>
+  <g class="rpm4"><text x="96" y="236" text-anchor="middle" class="ink" font-size="12">2290 rpm</text></g>
+
+  <line x1="190" y1="96.0" x2="410" y2="96.0" stroke="#262c36" stroke-dasharray="2 4"/><line x1="190" y1="123.5" x2="410" y2="123.5" stroke="#262c36" stroke-dasharray="2 4"/><line x1="190" y1="151.0" x2="410" y2="151.0" stroke="#262c36" stroke-dasharray="2 4"/><line x1="190" y1="178.5" x2="410" y2="178.5" stroke="#262c36" stroke-dasharray="2 4"/><line x1="190" y1="206.0" x2="410" y2="206.0" stroke="#262c36" stroke-dasharray="2 4"/>
+  <path id="curve" d="M 190.0 186.2 L 267.0 181.8 L 311.0 156.5 L 355.0 120.2 L 410.0 101.5" fill="none" stroke="#e5243b" stroke-width="2"/>
+  <circle cx="190.0" cy="186.2" r="3" fill="#0d1117" stroke="#e5243b" stroke-width="1.5"/><circle cx="267.0" cy="181.8" r="3" fill="#0d1117" stroke="#e5243b" stroke-width="1.5"/><circle cx="311.0" cy="156.5" r="3" fill="#0d1117" stroke="#e5243b" stroke-width="1.5"/><circle cx="355.0" cy="120.2" r="3" fill="#0d1117" stroke="#e5243b" stroke-width="1.5"/><circle cx="410.0" cy="101.5" r="3" fill="#0d1117" stroke="#e5243b" stroke-width="1.5"/>
+  <circle r="5" fill="#e6edf3"><animateMotion dur="5s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"><mpath href="#curve"/></animateMotion></circle>
+  <text x="190" y="222" class="mute" font-size="10.5">40°C</text>
+  <text x="410" y="222" class="mute" font-size="10.5" text-anchor="end">95°C</text>
+
+  <clipPath id="sc"><rect x="230" y="216" width="180" height="26"/></clipPath>
+  <text x="190" y="236" class="mute" font-size="10.5">cpu</text>
+  <g clip-path="url(#sc)"><polyline class="spark" points="230,231.5 238,233.9 246,226.9 254,235.0 262,228.5 270,230.9 278,235.2 286,228.9 294,235.5 302,229.9 310,235.0 318,234.7 326,230.1 334,224.4 342,234.3 350,232.9 358,227.2 366,222.7 374,227.9 382,230.4 390,222.3 398,235.3 406,224.0 414,231.9 422,234.0 430,231.5 438,233.9 446,226.9 454,235.0 462,228.5 470,230.9 478,235.2 486,228.9 494,235.5 502,231.5 510,233.9 518,226.9 526,235.0 534,228.5 542,230.9 550,235.2 558,228.9 566,235.5 574,229.9 582,235.0 590,234.7 598,230.1 606,224.4 614,234.3 622,232.9 630,227.2 638,222.7 646,227.9 654,230.4 662,222.3 670,235.3 678,224.0 686,231.9 694,234.0 702,231.5 710,233.9 718,226.9 726,235.0 734,228.5 742,230.9 750,235.2 758,228.9 766,235.5" fill="none" stroke="#e6edf3" stroke-width="1.2" opacity=".7"/></g>
+
+</svg>
