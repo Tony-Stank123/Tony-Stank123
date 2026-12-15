@@ -19,10 +19,7 @@ Also built: [SatQuery AI](https://github.com/Tony-Stank123/satquery), radar and 
 
 ### Lately
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Tony-Stank123&bg_color=0d1117&color=7d8590&line=e5243b&point=e6edf3&area=true&area_color=e5243b&hide_border=true&radius=6&custom_title=Contributions%20over%20the%20last%2031%20days" alt="Contribution activity over the last month" width="100%"/>
-
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=Tony-Stank123&show_icons=true&hide_border=true&border_radius=6&bg_color=0d1117&title_color=e6edf3&icon_color=e5243b&text_color=7d8590&include_all_commits=true&count_private=true" alt="GitHub stats"/>
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tony-Stank123&layout=compact&hide_border=true&border_radius=6&bg_color=0d1117&title_color=e6edf3&text_color=7d8590&langs_count=6" alt="Most used languages"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Tony-Stank123&show_icons=true&hide_border=true&border_radius=6&bg_color=0d1117&title_color=e6edf3&icon_color=e5243b&text_color=7d8590" alt="GitHub stats"/> <img height="170" src="https://streak-stats.demolab.com?user=Tony-Stank123&hide_border=true&border_radius=6&background=0d1117&stroke=262c36&ring=e5243b&fire=e5243b&currStreakNum=e6edf3&currStreakLabel=e5243b&sideNums=e6edf3&sideLabels=7d8590&dates=7d8590" alt="Contribution streak"/>
 
 <img src="https://raw.githubusercontent.com/Tony-Stank123/Tony-Stank123/output/snake-dark.svg" alt="A snake eating the contribution graph" width="100%"/>
 
